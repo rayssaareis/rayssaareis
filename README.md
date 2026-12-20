@@ -8,8 +8,10 @@
   </a>
 </p>
 
-
 <p align="center">
+  <a href="https://rayssaareis.github.io/Portfolio/">
+    <img src="./portfolio.png" width="400"/>
+  </a>
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=19&duration=2500&pause=5000&color=EDD7F4&center=true&vCenter=true&width=700&lines=Tools+and+Technologies%3A;Core+Skills%3A;"/>
 </p>
 
@@ -19,7 +21,6 @@
   </a>
 </p>
 
-
 <h3 align="center">
  🔗 <b>Connect with me:</b>
   <br>
@@ -27,6 +28,8 @@
   <a href="https://www.linkedin.com/in/rayssareisdev/">
     <img src="https://images.vexels.com/media/users/3/131245/isolated/preview/9351735cd3a456e88ad876588ab9e503-logo-do-linkedin.png" width="45"/>
   </a>
+  &nbsp;
+
 </h3>
 
 
